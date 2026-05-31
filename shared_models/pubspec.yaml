@@ -1,0 +1,8 @@
+# shared_models/pubspec.yaml
+name: shared_models
+description: Shared models and enums for the frontend and backend.
+version: 1.0.0
+publish_to: 'none' # Prevents accidental publishing to pub.dev
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # Make sure this matches your Flutter/Dart version
